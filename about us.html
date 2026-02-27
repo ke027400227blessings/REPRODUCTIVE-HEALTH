@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Wellness Warriors</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- Variables & Reset --- */
+        :root {
+            --primary-color: #d63384;    /* Deep Pink */
+            --secondary-color: #ffe6ee;  /* Light Pink */
+            --accent-color: #6f42c1;     /* Purple */
+            --text-dark: #333;
+            --text-light: #fff;
+            --bg-light: #fafafa;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* --- Header & Nav --- */
+        header {
+            background-color: var(--text-light);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--primary-color);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* --- Page Header --- */
+        .page-header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #fff0f3 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        /* --- Content --- */
+        .content-container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            flex: 1;
+        }
+
+        .about-text {
+            background: var(--text-light);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        .about-text h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+
+        /* Mission & Vision Grid */
+        .mv-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .mv-card {
+            background: var(--text-light);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s ease;
+            border-top: 5px solid var(--primary-color);
+        }
+
+        .mv-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .mv-card h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .mv-card p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        /* Back to Home Button */
+        .back-home-container {
+            text-align: center;
+            margin: 2rem 0 4rem 0;
+        }
+
+        .back-home {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .back-home:hover {
+            background-color: var(--primary-color);
+            transform: translateX(-5px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            text-align: center;
+            padding: 2rem;
+            margin-top: auto;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .mv-grid { grid-template-columns: 1fr; }
+            .page-header h1 { font-size: 2rem; }
+            nav { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Wellness Warriors</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="hygiene-tips.html">Hygiene Tips</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <h1>About Our Initiative</h1>
+        <p>Empowering Girls Through Knowledge & Confidence</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content-container">
+        <!-- About Section -->
+        <section class="about-text">
+            <h2>Who We Are</h2>
+            <p>
+                Wellness Warriors is a youth-centered reproductive health initiative dedicated to educating and empowering girls. 
+                We provide accurate, age-appropriate information about menstrual and reproductive health, hygiene, and self-care in a safe and supportive environment.
+            </p>
+            <p>
+                Our goal is to reduce fear, stigma, and misinformation around reproductive health. We believe that when girls understand their bodies, they gain confidence, make informed choices, and thrive in all aspects of life.
+            </p>
+        </section>
+
+        <!-- Mission & Vision -->
+        <div class="mv-grid">
+            <section class="mv-card">
+                <h2>Our Mission</h2>
+                <p>To educate, empower, and support girls by providing accessible, accurate, and age-appropriate reproductive health knowledge while promoting confidence and dignity.</p>
+            </section>
+
+            <section class="mv-card">
+                <h2>Our Vision</h2>
+                <p>To create a world where every girl understands her body, manages her health with confidence, and has access to the resources needed to thrive physically, mentally, and socially.</p>
+            </section>
+        </div>
+
+        <!-- Back to Home Button -->
+        <div class="back-home-container">
+            <a href="home.html" class="back-home">← Back to Home</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Wellness Warriors. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

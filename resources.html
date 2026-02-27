@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reproductive Health Resources</title>
+
+<style>
+:root {
+  --soft-pink: #ffe6ee;
+  --medium-pink: #ffb3c6;
+  --deep-pink: #ff6b9d;
+  --white: #ffffff;
+  --text-dark: #333;
+  --text-light: #666;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, var(--white), var(--soft-pink));
+  padding: 20px;
+  color: var(--text-dark);
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: var(--white);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  border: 2px solid var(--medium-pink);
+}
+
+/* Header */
+header {
+  background: linear-gradient(120deg, var(--deep-pink), var(--medium-pink));
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+}
+
+/* Navigation */
+.main-nav {
+  background: var(--soft-pink);
+  padding: 12px 0;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.main-nav li {
+  margin: 5px 15px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--deep-pink);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.main-nav a:hover {
+  color: #c2185b;
+}
+
+/* Main */
+main {
+  padding: 30px 20px;
+}
+
+/* Intro */
+.intro {
+  background: var(--soft-pink);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border-left: 4px solid var(--deep-pink);
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  color: var(--deep-pink);
+  margin: 30px 0 15px;
+  font-size: 1.6rem;
+}
+
+/* Resource Boxes */
+.resources-box {
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px dashed var(--medium-pink);
+  margin-bottom: 25px;
+}
+
+.resources-list {
+  list-style: none;
+}
+
+.resources-list li {
+  margin: 12px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+.resources-list li::before {
+  content: "🌸";
+  position: absolute;
+  left: 0;
+}
+
+/* Links */
+.resources-list a {
+  display: inline-block;
+  margin-top: 5px;
+  color: var(--deep-pink);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.resources-list a:hover {
+  text-decoration: underline;
+}
+
+/* Back Button */
+.back-home-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-home {
+  display: inline-block;
+  background: var(--deep-pink);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.back-home:hover {
+  background: #c2185b;
+}
+
+/* Footer */
+footer {
+  background: var(--soft-pink);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <h1>🌸 Reproductive Health Resources</h1>
+  <p class="subtitle">Trusted information, support, and guidance for reproductive health</p>
+</header>
+
+<!-- Navigation Bar -->
+<nav class="main-nav">
+    
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="hygiene-tips.html">Hygiene Tips</a></li>
+        <li><a href="ask a question.html">Ask a Question</a></li>
+        <li><a href="chat confidently.html">Chat Confidently</a></li>
+    </ul>
+
+    <!-- Hamburger for Mobile -->
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+
+<main>
+
+<section class="intro">
+  <p>
+    Explore trusted organizations, educational platforms, and support services
+    that provide accurate and youth-friendly reproductive health information.
+  </p>
+</section>
+
+<h2 class="section-title">🌍 Trusted Organizations</h2>
+
+<div class="resources-box">
+  <ul class="resources-list">
+    <li>
+      <strong>Planned Parenthood</strong><br>
+      <a href="https://www.plannedparenthood.org" target="_blank">Visit Website →</a>
+    </li>
+    <li>
+      <strong>World Health Organization (WHO)</strong><br>
+      <a href="https://www.who.int" target="_blank">Visit Website →</a>
+    </li>
+    <li>
+      <strong>Guttmacher Institute</strong><br>
+      <a href="https://www.guttmacher.org" target="_blank">Visit Website →</a>
+    </li>
+    <li>
+      <strong>Scarleteen</strong><br>
+      <a href="https://www.scarleteen.com" target="_blank">Visit Website →</a>
+    </li>
+  </ul>
+</div>
+
+<h2 class="section-title">📄 Learning Guides</h2>
+
+<div class="resources-box">
+  <ul class="resources-list">
+    <li>Menstrual Cycle Tracking Templates</li>
+    <li>Puberty Education Handouts</li>
+    <li>Reproductive Health Fact Sheets</li>
+    <li>Hygiene and Self-Care Guides</li>
+  </ul>
+</div>
+
+<div class="back-home-container">
+  <a href="home.html" class="back-home">← Back to Home</a>
+</div>
+
+</main>
+
+<footer>
+  <p>Made with 💖 for informed and empowered communities</p>
+  <p>© 2026 Reproductive Health Resources • Educational purposes only</p>
+</footer>
+
+</div>
+
+</body>
+</html>

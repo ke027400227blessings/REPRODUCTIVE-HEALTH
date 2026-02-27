@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness Warriors | Reproductive Health & Wellness</title>
+    <style>
+        :root {
+            --white: #ffffff;
+            --off-white: #f9f9f9;
+            --light-pink: #fce4ec;
+            --medium-pink: #f8bbd0;
+            --primary-pink: #ec407a;
+            --dark-pink: #880e4f;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --shadow: 0 4px 15px rgba(236, 64, 122, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--white); color: var(--text-dark); line-height: 1.6; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { font-size: 1.8rem; font-weight: 700; color: var(--primary-pink); letter-spacing: -1px; }
+        .logo span { color: var(--text-dark); }
+        
+        nav ul { 
+            display: flex; 
+            gap: 1.5rem; 
+        }
+        nav a { 
+            color: var(--text-dark); 
+            font-weight: 500;
+        }
+        nav a:hover { 
+            color: var(--primary-pink); 
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--light-pink) 0%, var(--white) 100%);
+            padding: 4rem 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 70vh;
+        }
+        .hero-text { flex: 1; padding-right: 2rem; }
+        .hero h1 { font-size: 3rem; line-height: 1.1; color: var(--dark-pink); margin-bottom: 1.5rem; }
+        .hero p { font-size: 1.1rem; color: var(--text-light); max-width: 500px; }
+        .hero-image {
+            flex: 1;
+            background-color: var(--white);
+            height: 350px;
+            border-radius: 20px 0 20px 0;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--medium-pink);
+            border: 2px solid var(--light-pink);
+        }
+
+        /* Services */
+        .services { padding: 4rem 5%; text-align: center; }
+        .section-title { color: var(--primary-pink); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 0.5rem; }
+        .services h2 { font-size: 2rem; color: var(--text-dark); margin-bottom: 2rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+        .service-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--light-pink);
+            transition: 0.3s;
+        }
+        .service-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--primary-pink); }
+        .icon-circle {
+            width: 50px; height: 50px;
+            background-color: var(--light-pink);
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--primary-pink);
+            font-size: 1.2rem;
+        }
+        .service-card h3 { margin-bottom: 0.5rem; color: var(--dark-pink); }
+        .service-card p { color: var(--text-light); font-size: 0.9rem; }
+
+        /* Mission */
+        .mission {
+            background-color: var(--primary-pink);
+            color: var(--white);
+            padding: 3rem 5%;
+            text-align: center;
+        }
+        .mission h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .mission p { font-size: 1rem; opacity: 0.95; max-width: 700px; margin: 0 auto; }
+
+        /* Footer */
+        footer {
+            background-color: var(--off-white);
+            padding: 2rem 5%;
+            border-top: 5px solid var(--light-pink);
+            text-align: center;
+        }
+        .footer-logo { font-weight: 700; color: var(--primary-pink); margin-bottom: 0.5rem; }
+        .footer-logo span { color: var(--text-dark); }
+        .copyright { color: var(--text-light); font-size: 0.85rem; margin-top: 1rem; }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 1rem; }
+            nav ul { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+            .hero { flex-direction: column; text-align: center; padding-top: 2rem; }
+            .hero-text { padding-right: 0; margin-bottom: 1.5rem; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Wellness<span>Warriors</span></div>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+             <li><a href="about us.html">about us</a></li>
+                <li><a href="hygiene-tips.html">Hygiene Tips</a></li>
+                <li><a href="resources.html">Resources</a></li>
+             <li><a href="ask%20a%20question.html">ask a question</a></li>
+                <li><a href="chat confidently.html">chat confidently</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Empowering Your Reproductive Journey</h1>
+            <p>Compassionate, confidential, and comprehensive reproductive healthcare for every stage of your life.</p>
+        </div>
+        <div class="hero-image">
+            <span></span>
+            <img src="7tdf79.jpg" alt="Nephia Grashia at a mensrual health teaching">
+        </div>
+    </section>
+
+    <section class="services">
+        <p class="section-title">What We Do</p>
+        <h2>Comprehensive Care</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-circle">♥</div>
+                <h3>Family Planning</h3>
+                <p>Expert guidance on contraception and preconception counseling.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-circle">✚</div>
+                <h3>STI Testing</h3>
+                <p>Fast, confidential, and judgment-free testing and treatment.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-circle">☀</div>
+                <h3>Wellness Exams</h3>
+                <p>Annual exams and preventative care for your long-term health.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-circle">☾</div>
+                <h3>Menopause Care</h3>
+                <p>Supportive management for perimenopause and menopause symptoms.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mission">
+        <h2>Healthcare Without Judgment</h2>
+        <p>At Wellness Warriors, we believe that reproductive health is human health. We provide a safe space for people of all backgrounds to access the care they need.</p>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Wellness<span>Warriors</span></div>
+        <p class="copyright">&copy; 2023 Wellness Warriors. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>                                                                                                                                                                                                                        
